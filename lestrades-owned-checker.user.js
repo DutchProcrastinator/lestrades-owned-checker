@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         Lestrade's - Steam ownership check
 // @namespace    https://github.com/DutchProcrastinator/lestrades-owned-checker
-// @version      1.0.0
-// @icon         https://www.google.com/s2/favicons?sz=64&domain=lestrades.com
+// @version      1.0.1
+// @icon         https://raw.githubusercontent.com/DutchProcrastinator/lestrades-owned-checker/main/icon.png
 // @description  Shows on Lestrade's whether you already own each Steam game or DLC, plus an "own X of Y" count on bundle pages
 // @author       DutchProcrastinator
 // @license      GPL-3.0-or-later

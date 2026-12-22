@@ -2,6 +2,7 @@
 
 ## Completed
 - Wrote and published `lestrades-owned-checker.user.js` 1.0.0: ownership badges on Steam items, plus an "own X of Y" line on bundle pages.
+- 1.0.1: Lestrade's logo as `icon.png`.
 - Added `LICENSE`, `README.md`, `AGENTS.md`, `CLAUDE.md`, `TASKS.md`, `DECISIONS.md`.
 
 ## Current State
